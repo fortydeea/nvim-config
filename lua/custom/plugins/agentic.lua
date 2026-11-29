@@ -3,7 +3,7 @@ return {
 
   --- @type agentic.PartialUserConfig
   opts = {
-    provider = 'goose-codex',
+    provider = 'claude',
     diff_preview = {
       layout = 'inline',
     },
@@ -19,6 +19,7 @@ return {
           GOOSE_PROVIDER = 'chatgpt_codex',
           GOOSE_MODEL = 'gpt-6.2-sol',
           GOOSE_THINKING_EFFORT = 'low',
+          GOOSE_CONTEXT_LIMIT = 1000000,
         },
       },
       ['goose-zai'] = {
@@ -29,6 +30,7 @@ return {
           GOOSE_PROVIDER = 'zai_coding_plan',
           GOOSE_MODEL = 'glm-5.4',
           GOOSE_THINKING_EFFORT = 'low',
+          GOOSE_CONTEXT_LIMIT = 1000000,
         },
       },
       ['claude'] = {
@@ -47,6 +49,7 @@ return {
           GOOSE_PROVIDER = 'openai',
           GOOSE_MODEL = 'gpt-6.2-sol',
           GOOSE_THINKING_EFFORT = 'low',
+          GOOSE_CONTEXT_LIMIT = 1000000,
         }
       },
     },
