@@ -52,6 +52,17 @@ return {
           GOOSE_CONTEXT_LIMIT = 1000000,
         }
       },
+      ['goose-ifm'] = {
+        name = 'Goose with default IFM API',
+        command = 'goose',
+        args = { 'acp' },
+        env = {
+          GOOSE_PROVIDER = 'ifm',
+          GOOSE_MODEL = 'IFM/K2-Horizon-375B-A23B',
+          GOOSE_THINKING_EFFORT = 'max',
+          GOOSE_CONTEXT_LIMIT = 524288,
+        }
+      },
     },
     keymaps = {
       widget = {
