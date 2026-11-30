@@ -17,7 +17,7 @@ return {
         args = { 'acp' },
         env = {
           GOOSE_PROVIDER = 'chatgpt_codex',
-          GOOSE_MODEL = 'gpt-6.2-sol',
+          GOOSE_MODEL = 'gpt-6.1-terra',
           GOOSE_THINKING_EFFORT = 'low',
           GOOSE_CONTEXT_LIMIT = 1000000,
         },
@@ -47,7 +47,7 @@ return {
         args = { 'acp' },
         env = {
           GOOSE_PROVIDER = 'openai',
-          GOOSE_MODEL = 'gpt-6.2-sol',
+          GOOSE_MODEL = 'gpt-6.1-terra',
           GOOSE_THINKING_EFFORT = 'low',
           GOOSE_CONTEXT_LIMIT = 1000000,
         }
