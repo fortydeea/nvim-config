@@ -3,7 +3,7 @@ return {
 
   --- @type agentic.PartialUserConfig
   opts = {
-    provider = 'claude',
+    provider = 'goose-codex',
     diff_preview = {
       layout = 'inline',
     },
