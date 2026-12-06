@@ -28,8 +28,8 @@ return {
         args = { 'acp' },
         env = {
           GOOSE_PROVIDER = 'zai_coding_plan',
-          GOOSE_MODEL = 'glm-5.4',
-          GOOSE_THINKING_EFFORT = 'low',
+          GOOSE_MODEL = 'glm-5.3',
+          GOOSE_THINKING_EFFORT = 'max',
           GOOSE_CONTEXT_LIMIT = 1000000,
         },
       },
