@@ -20,6 +20,7 @@ return {
           GOOSE_MODEL = 'gpt-6.2-sol',
           GOOSE_THINKING_EFFORT = 'low',
           GOOSE_CONTEXT_LIMIT = 1000000,
+          GOOSE_AUTO_COMPACT_TOKEN_LIMIT=800000,
         },
       },
       ['goose-zai'] = {
@@ -31,6 +32,7 @@ return {
           GOOSE_MODEL = 'glm-5.3',
           GOOSE_THINKING_EFFORT = 'max',
           GOOSE_CONTEXT_LIMIT = 1000000,
+          GOOSE_AUTO_COMPACT_TOKEN_LIMIT=800000,
         },
       },
       ['claude'] = {
@@ -50,6 +52,7 @@ return {
           GOOSE_MODEL = 'gpt-6.2-sol',
           GOOSE_THINKING_EFFORT = 'low',
           GOOSE_CONTEXT_LIMIT = 1000000,
+          GOOSE_AUTO_COMPACT_TOKEN_LIMIT=800000,
         }
       },
       ['goose-ifm'] = {
@@ -61,6 +64,7 @@ return {
           GOOSE_MODEL = 'IFM/K2-Horizon-375B-A23B',
           GOOSE_THINKING_EFFORT = 'max',
           GOOSE_CONTEXT_LIMIT = 524288,
+          GOOSE_AUTO_COMPACT_TOKEN_LIMIT=419430,
         }
       },
     },
