@@ -3,7 +3,7 @@ return {
 
   --- @type agentic.PartialUserConfig
   opts = {
-    provider = 'goose-codex',
+    provider = 'codex',
     diff_preview = {
       layout = 'inline',
     },
@@ -11,6 +11,10 @@ return {
       width = 40,
     },
     acp_providers = {
+      ['codex'] = {
+        name = 'Codex',
+        command = 'codex-acp'
+      },
       ['goose-codex'] = {
         name = 'Goose with Chatgpt Plus Subscription',
         command = 'goose',
